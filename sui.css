@@ -1,0 +1,187 @@
+@font-face {
+    font-family: 'HankenGrotesk';
+    src: url(HankenGrotesk-Medium.ttf)format('truetype');
+    font-weight: 400;
+
+}
+@font-face {
+    font-family: 'HankenGrotesk';
+    src: url(HankenGrotesk-Bold.ttf) format('truetype');
+    font-weight: 700;
+}
+body {font-family: HankenGrotesk;
+    width: 100vw;
+    height: 100vh;
+    background-color: aliceblue;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    margin: 0;
+    
+}
+.rect2{
+    width: 400px;
+    height: 550px;
+    background: linear-gradient(to bottom, #5D3EFB, #352FEB);
+
+    border-radius: 20px;
+    border: 2px beige;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    text-align: center;
+    justify-content: space-around;
+    align-items:center;
+    padding: 20px;
+    
+}
+.rect{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    width:400px;
+    height: 550px;
+    background-color: white;
+    border-radius: 20px;
+    border-bottom-left-radius:0px;
+    border-top-left-radius: 0px;
+    border: 2px beige;
+    border-right: none;
+    padding: 20px;
+    
+    
+}
+.sum{
+    font-size:25px;
+    font-family: HankenGrotesk;
+    font-weight: 700;
+    margin-bottom: -100px;
+}
+.father-rect{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.circle{
+    text-align: center;
+    border-radius: 50%;
+background: radial-gradient(circle, #472CDB, #4633E7);
+    width: 250px;
+    height: 250px;
+}
+
+.num {
+    font-size:80px;   
+    font-family: HankenGrotesk;
+    font-weight: 700;
+}
+.of{
+    color: rgb(161, 157, 157);
+    margin-top: -80px;
+}
+
+.para{
+    color: rgb(208, 206, 206);
+}
+.yr{
+    color: rgb(194, 191, 191);
+    font-size:25px;
+    font-family: HankenGrotesk;
+    font-weight: 700;
+    margin-top: 15px;
+}
+.rn{
+    background-color: rgba(255, 0, 0, 0.068);
+    border-radius: 10px;
+    padding: 5px;
+    color: red;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    
+}
+.rnsc{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width:110px;
+}
+.mem{
+    background-color: rgba(255, 166, 0, 0.084);
+    border-radius: 10px;
+    padding: 5px;
+    color: orange;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.memsc{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 110px;
+}
+.vb{
+    background-color: rgba(144, 238, 144, 0.119);
+    border-radius: 10px;
+    padding: 5px;
+    color: lightgreen;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.vbsc{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 95px;
+}
+.vis{
+    background-color: rgba(0, 0, 255, 0.09);
+    border-radius: 10px;
+    padding: 5px;
+    color: darkblue;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.vissc{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 95px;
+}
+.mark{
+    color: black;
+}
+.total{
+    color: grey;
+}
+.last{
+    background-color: rgba(48, 59, 89);
+    border-radius: 35px;
+    padding: 15px;
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+}
+.parentd{
+    display: flex;
+    height: 350px;
+    flex-direction: column;
+    justify-content: space-around;
+    font-size: 18px;
+    margin-top: 50px;
+    
+}
+.twi{
+    justify-content: space-around;
+}
+.analy{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 80px;
+    font-weight: 700;
+}
